@@ -36,8 +36,6 @@
 
 配套仓库 [`nyqbb/asi_epoch-law`](https://github.com/nyqbb/asi_epoch-law) 记录项目的架构方案与任务拆分：
 
-- [超级智能架构方案](https://github.com/nyqbb/asi_epoch-law/blob/main/%E8%B6%85%E7%BA%A7%E6%99%BA%E8%83%BD.md)
-- [方案说明](https://github.com/nyqbb/asi_epoch-law/blob/main/%E8%B6%85%E7%BA%A7%E6%99%BA%E8%83%BD%E8%AF%B4%E6%98%8E.md)
 - [AGPL-3.0 许可证](https://github.com/nyqbb/asi_epoch-law/blob/main/LICENSE)
 
 这些文档介绍设计与规划，不应被视为功能已经实现或经过验证的证明。
